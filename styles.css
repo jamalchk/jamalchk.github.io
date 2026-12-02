@@ -1,6 +1,6 @@
 :root {
     --dark-gray: #1E1E1E;
-    --primary-color: #fedf42;
+    --primary-color: #fff456;
     --door1: #fff0fc; 
     --door2: #b4d6ff; 
     --door3: #ff91c8; 
@@ -39,6 +39,7 @@ body {
     align-items: center;
     justify-content: center;
     height: 100%;
+    border: 4px dashed red;
 }
 
 
